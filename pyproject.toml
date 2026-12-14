@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=70.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tgheike"
+version = "0.1.0"
+description = "tgheike：从零重写的 YOLO11 检测实现（保持 ultralytics 对外 API）"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "AGPL-3.0" }
+keywords = ["yolo", "yolo11", "object-detection", "pytorch", "computer-vision"]
+authors = [{ name = "tgheike" }]
+maintainers = [{ name = "tgheike" }]
+dependencies = [
+    "torch>=2.0.0",
+    "torchvision>=0.15.0",
+    "numpy>=1.23",
+    "opencv-python>=4.6",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+yolo = "ultralytics.cli:main"
+tgheike = "ultralytics.cli:main"
+
+[project.urls]
+Homepage = "https://example.com/tgheike"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = ["ultralytics*"]
+
+[tool.setuptools.package-data]
+ultralytics = ["cfg/*.yaml", "cfg/models/**/*.yaml", "py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 140
+exclude = [".parity", "runs"]

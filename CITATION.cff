@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use tgheike in your work, please cite it as below."
+title: "tgheike: a from-scratch YOLO11 detection implementation"
+abstract: "一个保持 ultralytics 对外 API 的 YOLO11 检测实现，网络构件、图构建器、推理引擎与后处理均为重新编写，可直接加载官方 yolo11 权重。"
+authors:
+  - family-names: "tgheike"
+    given-names: "tgheike"
+version: 0.1.0
+date-released: "2026-12-14"
+license: AGPL-3.0
+repository-code: "https://example.com/tgheike"
+references:
+  - type: software
+    title: "Ultralytics YOLO"
+    authors:
+      - family-names: "Jocher"
+        given-names: "Glenn"
+    url: "https://github.com/ultralytics/ultralytics"
+    license: AGPL-3.0

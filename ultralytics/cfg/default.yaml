@@ -1,0 +1,37 @@
+# tgheike 🚀 AGPL-3.0 License
+# 我的项目全局默认配置（推理链路用到的键都在这里，训练相关键先占位）
+
+task: detect
+mode: predict
+
+# 模型 / 数据
+model:
+data:
+
+# 推理 / 验证
+imgsz: 640
+conf: 0.25
+iou: 0.45
+max_det: 300
+half: False
+device:
+classes:  # 只保留指定类别 id
+agnostic_nms: False
+augment: False
+
+# 保存
+save: True
+save_txt: False
+save_conf: False
+project: runs/detect
+name: predict
+exist_ok: False
+verbose: True
+
+# 训练（占位，核心尚未重写）
+epochs: 100
+batch: 16
+workers: 8
+optimizer: auto
+lr0: 0.01
+seed: 0
