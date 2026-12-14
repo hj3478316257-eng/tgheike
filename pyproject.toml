@@ -37,7 +37,7 @@ include-package-data = true
 include = ["ultralytics*"]
 
 [tool.setuptools.package-data]
-ultralytics = ["cfg/*.yaml", "cfg/models/**/*.yaml", "py.typed"]
+ultralytics = ["cfg/*.yaml", "cfg/models/*/*.yaml", "py.typed"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
