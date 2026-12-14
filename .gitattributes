@@ -1,0 +1,10 @@
+# 统一换行符，避免 Windows/Linux 协作时整文件 diff
+* text=auto eol=lf
+
+# 二进制文件不做文本转换
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.pt binary
+*.onnx binary
+*.engine binary
