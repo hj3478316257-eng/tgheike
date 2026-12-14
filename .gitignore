@@ -1,4 +1,4 @@
-# 忽略
+# Python
 __pycache__/
 *.py[cod]
 *.egg-info/
@@ -6,19 +6,20 @@ build/
 dist/
 .venv/
 venv/
+.pytest_cache/
 
-# 运行产物
-runs/
+# 权重与导出产物（不进仓库，走 Releases 分发）
 *.pt
 *.onnx
 *.engine
+*.tflite
+*.mlpackage
+runs/
 .parity/
-yolo11n.pt
-*.jpg
-!examples/assets/*.jpg
 
-# 环境
+# 环境与编辑器
 .env
 .idea/
 .vscode/
 .DS_Store
+Thumbs.db
